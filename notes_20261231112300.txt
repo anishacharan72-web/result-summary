@@ -1,0 +1,75 @@
+12.31 11:22 AM
+style.css
+body {
+    background-color: lightblue;
+    font-family: Arial;
+}
+
+.container {
+    width: 700px;
+    margin: auto;
+    background-color: white;
+    display: block;
+    border-radius: 20px;
+}
+
+.result {
+    width: 50%;
+    background-color: blue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.circle {
+    background-color: darkblue;
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    margin: auto;
+    padding: 5px;
+}
+
+.circle h1 {
+    font-size: 45px;
+    margin-bottom: 0;
+}
+
+.summary {
+    width: 50%;
+    padding: 20px;
+}
+
+.summary p {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.one {
+    background-color: pink;
+}
+
+.two {
+    background-color: lightyellow;
+}
+
+.three {
+    background-color: lightgreen;
+}
+
+.four {
+    background-color: lavender;
+}
+span {
+    float: right;
+} 
+
+button {
+    background-color: darkblue;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 20px;
+}
