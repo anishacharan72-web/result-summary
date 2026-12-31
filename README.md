@@ -1,2 +1,2 @@
 # result-summary
-Result summary component
+Result summary component using html and css 
